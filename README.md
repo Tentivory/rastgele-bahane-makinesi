@@ -50,3 +50,4 @@ Katkıda bulunmak istiyorsanız, önce bir bahane üretin. Sonra pull request a�
 *Bu proje ciddiyetle yazılmıştır. Ciddiyetle. Gerçekten. Gülmeyin.*
 
 <!-- gizli: YWJzdXJkIGtvb2Q= -->
+<!-- super gizli: a3V5cnVrIGJla2xlcmlrZW4gYmFoYW5lIHVyZXRkaWs= -->
